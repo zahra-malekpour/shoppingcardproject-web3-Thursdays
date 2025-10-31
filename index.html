@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه محصولات</title>
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="stylesheet" href="./style/fonts.css">
+</head>
+<body class="bg-light">
+  <header class="text-center p-3 shadow-sm">
+    <h1>فروشگاه من</h1>
+  </header>
+
+  <main class="container-fluid mt-3">
+    <div class="row d-flex justify-content-between">
+      
+      
+      <section class="col-12 col-md-8">
+        <div class="row g-3 pb-3" id="products">
+          
+        </div>
+      </section>
+      
+     
+      <aside id="shoppingBasket" class="col-12 col-md-4">
+        <div class="p-2 border rounded bg-white shadow-sm">
+          <h2 class="bg-danger rounded text-white text-center p-3">سبد خرید</h2>
+          <ul id="shoppingBasket-items" class="list-unstyled"></ul>
+          <p class="mt-3 fw-bold">جمع کل: <span id="total-price">0</span> تومان</p>
+          <button id="clear-cart" class="btn btn-outline-danger w-100">پاک کردن سبد خرید</button>
+        </div>
+      </aside>
+    
+    </div>
+  </main>
+
+  <div id="customAlert" class="custom-alert">
+    <div class="custom-alert-box">
+      <p id="customAlertMessage"></p>
+      <button id="customAlertClose">تأیید</button>
+    </div>
+  </div>
+
+
+  <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

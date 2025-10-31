@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p001",
+    "name": "مداد رنگی ۱۲ رنگ تیان بوون مدل Triangle",
+    "image": "./image/colorfulpen.webp",
+    "price": 198000,
+    "discount": 10,
+    "stock": 20
+  },
+  {
+    "id": "p002",
+    "name": "آبرنگ پلیکان کد 720854",
+    "image": "./image/abrang.webp",
+    "price": 410000,
+    "discount": 40,
+    "stock": 15
+  },
+  {
+    "id": "p003",
+    "name": "ست خط کش پالمو مدل ژله ای بسته 4 عددی",
+    "image": "./image/setpargar.webp",
+    "price": 220000,
+    "discount": 10,
+    "stock": 25
+  },
+  {
+    "id": "p004",
+    "name": "کوله پشتی مدرسه کد 2545",
+    "image": "./image/koole.webp",
+    "price": 1810000,
+    "discount": 10,
+    "stock": 10
+  },
+  {
+    "id": "p005",
+    "name": "جامدادی توریث مدل HFS-4500",
+    "image": "./image/jamedadi.webp",
+    "price": 124000,
+    "discount": 10,
+    "stock": 30
+  },
+  {
+    "id": "p006",
+    "name": "کارت پستال گالری نفیس طرح گل‌بهار کد NK03 - بسته 8 عددی",
+    "image": "./image/postalcard.webp",
+    "price": 124000,
+    "discount": 10,
+    "stock": 40
+  },
+  {
+    "id": "p007",
+    "name": "کره جغرافیایی مدل مغناطیسی معلق",
+    "image": "./image/koregeoghrafi.webp",
+    "price": 5130000,
+    "discount": 10,
+    "stock": 5
+  },
+  {
+    "id": "p008",
+    "name": "تخته وایت برد مدل شیشه ای کد mag20 سایز 100×80 سانتی متر به همراه پایه نگهدارنده",
+    "image": "./image/takhteboard.webp",
+    "price": 5900000,
+    "discount": 10,
+    "stock": 3
+  },
+  {
+    "id": "p009",
+    "name": "چراغ مطالعه مدل 6082Q",
+    "image": "./image/cheraghmotalea.webp",
+    "price": 368000,
+    "discount": 10,
+    "stock": 12
+  },
+  {
+    "id": "p010",
+    "name": "ساک خرید خندالو مدل ایران کد 2464",
+    "image": "./image/sakekharid.webp",
+    "price": 139000,
+    "discount": 10,
+    "stock": 25
+  },
+  {
+    "id": "p011",
+    "name": "سالنامه سال 1404 سم مدل نیم وزیری طرح دریا",
+    "image": "./image/salname.webp",
+    "price": 263000,
+    "discount": 10,
+    "stock": 18
+  },
+  {
+    "id": "p012",
+    "name": "ست خودکار، روان نویس و مداد نوکی یوروپن مدل Join",
+    "image": "./image/khodenevis.webp",
+    "price": 263000,
+    "discount": 10,
+    "stock": 22
+  }
+]

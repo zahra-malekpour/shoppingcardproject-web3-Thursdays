@@ -1,0 +1,238 @@
+body {
+  background: #f5e6d3;
+  font-family: 'Vazirmatn-Regular', Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #a00707; 
+  color: #ffffff;
+  padding: 25px 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+header h1 {
+  font-weight: 900;
+  font-size: 2.2rem;
+}
+
+/* ----- کارت محصولات ----- */
+.card {
+  background: #fffaf0;
+  border: 1px solid #e0d3c0;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  border-bottom: 1px solid #eee;
+}
+
+.card-body p {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.btn-click {
+  background: #d35400;
+  color: #fff;
+  border-radius: 12px;
+  font-weight: bold;
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.btn-click:hover {
+  background: #c14400;
+}
+
+/* ----- سبد خرید ----- */
+#shoppingBasket {
+  background: #fffaf0; /* سفید با ته‌رنگ گرم */
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  padding: 20px;
+  position: sticky;
+  top: 20px;
+}
+
+#shoppingBasket h2 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  background: #be5912; 
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 10px;
+  color: #fff;
+  text-align: center;
+}
+
+#shoppingBasket-items {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-bottom: 15px;
+}
+
+#shoppingBasket-items li {
+  background: #fdf1e0;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+#shoppingBasket-items li:hover {
+  background: #fce9d1;
+}
+#shoppingBasket-items li img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-left: 10px; 
+  border-radius: 8px;
+}
+#shoppingBasket-items .product-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+#shoppingBasket-items .product-info .product-name {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+#shoppingBasket-items .product-info small {
+  font-size: 0.8rem;
+  color: #888;
+}
+#shoppingBasket-items li span.product-name {
+  display: inline-block;
+  max-width: 150px; 
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+
+#shoppingBasket-items .remove-btn {
+  background: #e36136;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#shoppingBasket-items .remove-btn:hover {
+  background-color: #5a3e35;
+}
+
+#shoppingBasket p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #cb8523;
+  text-align: center;
+}
+.price-box {
+  text-align: left;
+}
+
+.price-box .original {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.price-box .discounted {
+  font-weight: bold;
+  color: #d35400;
+}
+
+#total-price {
+  color: #d35400; /* نارنجی */
+  font-weight: 900;
+}
+
+#clear-cart {
+  background: #f5d714; /* قهوه‌ای آجری */
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  font-weight: bold;
+  width: 100%;
+}
+
+#clear-cart:hover {
+  background: #5a3e35;
+}
+
+
+.quantity-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #b64c06;
+  font-size: 0.8rem;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-btn:hover {
+  background: #d04314;
+}
+.remove-btn {
+  font-size: 0.8rem;
+  padding: 4px 8px;
+}
+
+.custom-alert {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-alert-box {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  text-align: center;
+  min-width: 250px;
+}
+
+.custom-alert-box button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.custom-alert-box button:hover {
+  background: #0056b3;
+}
+
+
